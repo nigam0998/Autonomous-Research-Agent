@@ -1,0 +1,11 @@
+langchain
+langchain-google-genai
+langchain-community
+langchain-openai
+streamlit
+sentence-transformers
+faiss-cpu
+pypdf
+openai
+tiktoken
+python-dotenv
